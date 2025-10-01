@@ -12,3 +12,14 @@
 
 * https://www.dataengineeringweekly.com/p/what-supporting-our-ai-overlords
 * https://tomtunguz.com/future-ai-data-architecture-enterprise-stack/
+
+## Writing
+
+#### AI hiring
+
+* https://workweave.dev/blog/hiring-only-senior-engineers-is-killing-companies
+* https://ethanding.substack.com/p/every-company-has-the-same-hiring
+* https://baoyu.io/translations/ai-wont-kill-junior-devs-but-your
+* https://blog.caesar-chi.com/2025/05/gai-ai.html
+* https://www.linkedin.com/posts/maggiesass-phd_a-lot-of-people-i-know-are-in-the-job-market-activity-7358534888397959170-jSFD/
+* https://www.centraltest.com/blog/6-creative-interview-questions-uncover-top-talent
