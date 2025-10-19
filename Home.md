@@ -9,6 +9,7 @@
 ## Data
 
 * https://davidsj.substack.com/p/open-semantic-interchange
+* https://www.dataengineeringweekly.com/p/revisiting-medallion-architecture-760
 
 ## Agent
 
